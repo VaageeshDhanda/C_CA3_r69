@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0268-missing-number) |
+| [0412-fizz-buzz](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0412-fizz-buzz) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/2469-convert-the-temperature) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/1929-concatenation-of-array) |
 ## Dynamic Programming
 |  |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0125-valid-palindrome) |
+| [0412-fizz-buzz](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0412-fizz-buzz) |
 ## Binary Search
 |  |
 | ------- |
