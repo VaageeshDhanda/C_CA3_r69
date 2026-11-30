@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0001-two-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -20,10 +21,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0268-missing-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/2469-convert-the-temperature) |
@@ -39,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
@@ -61,4 +65,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0125-valid-palindrome) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/VaageeshDhanda/C_CA3_r69/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
